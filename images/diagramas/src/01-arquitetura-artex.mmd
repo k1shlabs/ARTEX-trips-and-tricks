@@ -1,0 +1,18 @@
+flowchart TB
+  OP["Operador<br/>define alvo, escopo e objetivo"] --> UI
+  subgraph HOST["Host do operador - container ou binário único em Go"]
+    UI["Console web Next.js - porta 8787"] --> GOALS["Goals<br/>metas verificáveis"]
+    GOALS --> PL["Planner<br/>único gerador de intents"]
+    PL -->|"1. grava intents"| DB[("PostgreSQL<br/>grafo de ativos + grafo de exploração")]
+    DB -->|"2. worker reivindica intent"| W["Workers x N - padrão 3"]
+    W -->|"4. grava fatos, ativos, achados"| DB
+    DB -.->|"5. mudança no grafo acorda o planner"| PL
+    W -->|"3. ferramentas reais"| PX["Proxy MITM de gravação - porta 8788"]
+    POOL["Pool de LLM<br/>failover entre provedores e chaves"]
+    ENR["Enrichment<br/>DNS direto + GET por ativo novo"]
+  end
+  PL -.-> POOL
+  W -.-> POOL
+  POOL --> LLM["Provedores LLM<br/>DeepSeek, GLM, Grok, Claude, GPT, revendedores, Ollama"]
+  PX --> ALVO["Alvo<br/>web, API, nuvem, AD"]
+  ENR --> ALVO

@@ -1,0 +1,82 @@
+attack_technique: T1505.003
+display_name: 'Server Software Component: Web Shell'
+atomic_tests:
+- name: ARTEX - Lab emulation page and short incremental script names in the web root
+  auto_generated_guid: 35f28704-18b9-4381-8fad-d2bf4d73791a
+  description: |
+    Run on the Linux TARGET (Apache with PHP). Writes the ARTEX Defense Kit
+    emulation page (src/artex-lab-emu.php: fixed discovery commands, no request
+    input, answers only #{allowed_ip}) and three inert PHP files with short
+    incremental names, as ARTEX agents do (cl1217.jsp, f1219a.jsp, z1219.jsp
+    reported by Google GTIG via ThreatDefence; incremental short-lived web
+    shells reported by Microsoft 25/11/2026).
+    Expected Wazuh telemetry: FIM "file added" events for .php files under the
+    web root (stock rule 554) and the ARTEX web-root script rule.
+  supported_platforms:
+  - linux
+  input_arguments:
+    web_root:
+      description: Apache document root on the target
+      type: path
+      default: /var/www/html
+    allowed_ip:
+      description: Only address allowed to call the emulation page (attacker host)
+      type: string
+      default: 192.0.2.20
+    page_source:
+      description: Path of the emulation page in the atomics folder
+      type: path
+      default: PathToAtomicsFolder/T1505.003/src/artex-lab-emu.php
+  dependency_executor_name: sh
+  dependencies:
+  - description: |
+      Apache must serve PHP from #{web_root}
+    prereq_command: |
+      test -d #{web_root} && (php -v >/dev/null 2>&1 || ls /etc/apache2/mods-enabled/ | grep -q php)
+    get_prereq_command: |
+      echo "Install Apache with PHP (apt install apache2 libapache2-mod-php) and rerun."; exit 1
+  executor:
+    name: sh
+    elevation_required: true
+    command: |
+      sed "s/ARTEX_LAB_ALLOWED_IP/#{allowed_ip}/" "#{page_source}" > "#{web_root}/artex-lab-emu.php"
+      for n in cl1217 f1219a z1219; do printf '<?php // ARTEX Defense Kit inert lab file\n' > "#{web_root}/$n.php"; done
+      ls -l #{web_root}/artex-lab-emu.php #{web_root}/cl1217.php #{web_root}/f1219a.php #{web_root}/z1219.php
+    cleanup_command: |
+      rm -f #{web_root}/artex-lab-emu.php #{web_root}/cl1217.php #{web_root}/f1219a.php #{web_root}/z1219.php
+- name: ARTEX - Call the lab emulation page (web server spawns a shell)
+  auto_generated_guid: 93af94a9-05fe-4f6d-976b-4b10eef9faa3
+  description: |
+    Run on the ATTACKER host after test 1. Calls the emulation page, so Apache
+    runs a shell and discovery commands as www-data, the telemetry of an ARTEX
+    web shell (Microsoft 25/11/2026: web server processes spawning sh/bash).
+    The user agent is the scripted check reported by Eye Security
+    (Mozilla/5.0 (compatible; ArtExVerify/1.0)).
+    Expected Wazuh telemetry: Apache access line for the page and, on the target,
+    auditd execve records of sh and discovery commands with uid www-data;
+    ARTEX "web server spawns shell" and discovery burst rules.
+  supported_platforms:
+  - windows
+  - linux
+  input_arguments:
+    target_url:
+      description: Base URL of the lab web server (no trailing slash)
+      type: string
+      default: http://192.0.2.10
+    user_agent:
+      description: User agent sent with every request
+      type: string
+      default: Mozilla/5.0 (compatible; ArtExVerify/1.0)
+    calls:
+      description: Number of calls to the emulation page
+      type: integer
+      default: 3
+  executor:
+    name: powershell
+    elevation_required: false
+    command: |
+      $c = if ($IsLinux -or $IsMacOS) { 'curl' } else { 'curl.exe' }
+      for ($i = 1; $i -le #{calls}; $i++) {
+        & $c -s -A "#{user_agent}" "#{target_url}/artex-lab-emu.php"
+        Start-Sleep -Seconds 2
+      }

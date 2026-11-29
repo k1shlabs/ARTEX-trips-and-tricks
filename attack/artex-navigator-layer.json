@@ -1,0 +1,422 @@
+{
+  "name": "ARTEX - técnicas observadas em campanhas reais",
+  "versions": {
+    "attack": "13",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Técnicas reportadas por FBI, Microsoft, CrowdStrike e Huntress em intrusões com ARTEX (ago-nov/2026), em ATT&CK v13.1 (versão carregada pelo Wazuh 4.14.10). Score = número de fontes que citam a técnica.",
+  "techniques": [
+    {
+      "techniqueID": "T1588.002",
+      "score": 3,
+      "comment": "Uso de ferramentas de pentest comuns (nmap, sqlmap, hydra, nuclei, ffuf, Metasploit) pelos agentes; Uso do ARTEX e de LLMs (DeepSeek, GLM, Grok, Claude) para conduzir a intrusão | Fontes: MS-1125, CS-KR, CS-VP | ID na fonte: T1588.007",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1583.003",
+      "score": 1,
+      "comment": "VPS para hospedar a instância ARTEX (38.244.50[.]120) e proxies | Fontes: CS-KR",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1595",
+      "score": 2,
+      "comment": "Varredura ativa e mapeamento WHOIS de ativos | Fontes: FBI, MS-1021",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1595.001",
+      "score": 1,
+      "comment": "Varredura de blocos IP e portas | Fontes: MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1595.002",
+      "score": 1,
+      "comment": "Varredura de vulnerabilidades (CVEs conhecidos) | Fontes: MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1595.003",
+      "score": 2,
+      "comment": "Fuzzing de diretórios web com 500+ requisições | Fontes: FBI, MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1594",
+      "score": 1,
+      "comment": "Leitura de bundles JavaScript, source maps, configs de runtime e documentação de API | Fontes: MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1580",
+      "score": 3,
+      "comment": "Mapeamento de permissões de credenciais Azure e AWS (DryRun, validação ARM, escrita e exclusão de blob de teste) | Fontes: FBI, MS-1021, MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1526",
+      "score": 1,
+      "comment": "Descoberta de serviços de nuvem acessíveis com a credencial obtida | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1087.004",
+      "score": 3,
+      "comment": "Enumeração de contas de nuvem e service principals | Fontes: FBI, MS-1021, MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1069.003",
+      "score": 1,
+      "comment": "Descoberta de grupos e permissões de nuvem | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 3,
+      "comment": "SQLi, SSTI, XXE, SSRF, IDOR, upload anônimo, injeção de comando e bypass de autenticação | Fontes: FBI, MS-1125, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 3,
+      "comment": "Credenciais vazadas e configurações de VPN roubadas | Fontes: FBI, MS-1125, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1078.004",
+      "score": 4,
+      "comment": "Uso de credencial de aplicação ConnectWise para autenticar em tenants de clientes | Fontes: FBI, MS-1021, MS-1125, HUN",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1133",
+      "score": 2,
+      "comment": "Acesso à rede interna por VPN com configuração e chave vazadas | Fontes: FBI, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1195",
+      "score": 2,
+      "comment": "Comprometimento da cadeia de suprimentos da ConnectWise | Fontes: FBI, MS-1021",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1199",
+      "score": 3,
+      "comment": "Abuso de confiança entre tenants e federação B2B | Fontes: FBI, MS-1021, MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1110.001",
+      "score": 1,
+      "comment": "Adivinhação de senhas fracas | Fontes: MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1110.003",
+      "score": 2,
+      "comment": "Password spray com pico de 2.900 falhas por minuto | Fontes: MS-1125, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1606",
+      "score": 2,
+      "comment": "Token de administrador forjado com chave de autenticação não rotacionada | Fontes: FBI, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1606.002",
+      "score": 2,
+      "comment": "Assertivas SAML não assinadas | Fontes: FBI, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1552.001",
+      "score": 2,
+      "comment": "Senhas de administrador em bundles JavaScript de SPA, arquivos .env e configs | Fontes: FBI, MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1552.005",
+      "score": 3,
+      "comment": "Consulta ao serviço de metadados da nuvem via XXE | Fontes: FBI, MS-1125, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1552.006",
+      "score": 1,
+      "comment": "Credenciais em Group Policy Preferences | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1555",
+      "score": 3,
+      "comment": "Leitura de senhas LAPS; Leitura de segredos em Azure Key Vault | Fontes: FBI, CS-VP, MS-1021 | ID na fonte: T1555.006",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1528",
+      "score": 1,
+      "comment": "Obtenção de tokens de aplicação (Microsoft Graph) | Fontes: MS-1021",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1003.006",
+      "score": 1,
+      "comment": "DCSync para obter a chave krbtgt | Fontes: MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1003.008",
+      "score": 1,
+      "comment": "Leitura de /etc/shadow | Fontes: MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1558.003",
+      "score": 2,
+      "comment": "Kerberoasting | Fontes: FBI, MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1505.003",
+      "score": 3,
+      "comment": "Web shells JSP e PHP (inclusive via log do MySQL redirecionado para pasta web) | Fontes: FBI, MS-1125, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059",
+      "score": 2,
+      "comment": "Execução de comandos por web shell e APIs Kudu | Fontes: FBI, MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 1,
+      "comment": "Scripts iterativos de enumeração em PowerShell contra controladores de domínio | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1651",
+      "score": 2,
+      "comment": "Comandos administrativos de nuvem (Kudu, cloud systems manager, scripts em VMs Azure) | Fontes: MS-1125, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1098.001",
+      "score": 4,
+      "comment": "Segredos adicionados a aplicações OAuth existentes | Fontes: FBI, MS-1021, MS-1125, HUN",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1098.003",
+      "score": 4,
+      "comment": "Aplicação se atribui o papel Global Administrator | Fontes: FBI, MS-1021, MS-1125, HUN",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1134.001",
+      "score": 2,
+      "comment": "Abuso de delegação restrita baseada em recurso (RBCD) | Fontes: FBI, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1574.001",
+      "score": 2,
+      "comment": "DLL do BLOODALCHEMY carregada por binário GameHook renomeado | Fontes: FBI, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1036.005",
+      "score": 2,
+      "comment": "Binário GameHook renomeado para svchost.exe | Fontes: FBI, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 1,
+      "comment": "Transferência de RATs (WISP, vshell, AdaptixC2) | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1518.001",
+      "score": 2,
+      "comment": "Inventário de hosts Windows sem o sensor EDR | Fontes: FBI, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1087.002",
+      "score": 2,
+      "comment": "Enumeração de mais de 110.000 objetos do Active Directory | Fontes: FBI, MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021",
+      "score": 1,
+      "comment": "Movimento lateral com reuso de credenciais | Fontes: MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021.006",
+      "score": 1,
+      "comment": "Tentativa de movimento lateral por WinRM | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1550.002",
+      "score": 1,
+      "comment": "Pass-the-Hash (bloqueado por proteção de endpoint) | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1550.003",
+      "score": 1,
+      "comment": "Pass-the-Ticket | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1557.001",
+      "score": 1,
+      "comment": "Relay Kerberos e SMB | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1114.002",
+      "score": 2,
+      "comment": "Leitura de caixas de correio em servidor comprometido | Fontes: FBI, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1213",
+      "score": 1,
+      "comment": "Consulta a bancos de dados de backend | Fontes: MS-1125 | ID na fonte: T1213.006",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1530",
+      "score": 2,
+      "comment": "Leitura em massa de blobs em armazenamento de nuvem | Fontes: FBI, MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1005",
+      "score": 1,
+      "comment": "Coleta de dados do sistema local | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1074.001",
+      "score": 1,
+      "comment": "Staging local de dados | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1074.002",
+      "score": 1,
+      "comment": "Volumes novos de 100 GB para preparar exfiltração | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 1,
+      "comment": "C2 do BLOODALCHEMY por protocolos web | Fontes: FBI",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1090",
+      "score": 3,
+      "comment": "Proxies residenciais e SOCKS | Fontes: FBI, MS-1125, CS-KR",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1090.003",
+      "score": 2,
+      "comment": "Tor e relays comprometidos | Fontes: FBI, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1572",
+      "score": 2,
+      "comment": "Túneis Chisel e SoftEther | Fontes: FBI, CS-VP",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1102.002",
+      "score": 1,
+      "comment": "Saída de comandos enviada a URLs rotativas do webhook.site | Fontes: MS-1125",
+      "enabled": true,
+      "showSubtechniques": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#fde0dd",
+      "#c51b8a"
+    ],
+    "minValue": 1,
+    "maxValue": 4
+  },
+  "legendItems": [],
+  "showTacticRowBackground": true,
+  "selectTechniquesAcrossTactics": true
+}

@@ -1,0 +1,30 @@
+attack_technique: T1036.005
+display_name: 'Masquerading: Match Legitimate Name or Location'
+atomic_tests:
+- name: ARTEX - svchost.exe run from the VAPOR PANDA working folder
+  auto_generated_guid: 75ec9511-6817-40d9-99dd-e9f6fdcc7213
+  description: |
+    Run on the Windows TARGET. Emulates the BLOODALCHEMY loading chain reported
+    by CrowdStrike (VAPOR PANDA): a legitimate binary renamed svchost.exe and run
+    from outside System32, inside the agents' working folder
+    C:\ProgramData\artx5v\. The binary used here is a copy of whoami.exe, which
+    prints the user name and exits; no DLL is loaded and nothing persists.
+    Expected Wazuh telemetry: Sysmon event 11 (file created) and event 1
+    (process svchost.exe with image path outside System32 and OriginalFileName
+    whoami.exe); ARTEX masquerading and working-folder rules.
+  supported_platforms:
+  - windows
+  input_arguments:
+    work_dir:
+      description: Working folder reported by CrowdStrike
+      type: path
+      default: C:\ProgramData\artx5v
+  executor:
+    name: powershell
+    elevation_required: false
+    command: |
+      New-Item -ItemType Directory -Path "#{work_dir}" -Force | Out-Null
+      Copy-Item "$env:SystemRoot\System32\whoami.exe" "#{work_dir}\svchost.exe" -Force
+      & "#{work_dir}\svchost.exe"
+    cleanup_command: |
+      Remove-Item "#{work_dir}" -Recurse -Force -ErrorAction Ignore

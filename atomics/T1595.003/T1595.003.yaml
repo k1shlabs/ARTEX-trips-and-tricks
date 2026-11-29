@@ -1,0 +1,50 @@
+attack_technique: T1595.003
+display_name: 'Active Scanning: Wordlist Scanning'
+atomic_tests:
+- name: ARTEX - Not-found canary followed by wordlist fuzzing
+  auto_generated_guid: bded0430-3632-48c3-84e0-a5f9bd6ac011
+  description: |
+    Emulates the ARTEX fuzzing pattern: one request to a placeholder path to
+    learn the "not found" response (/zzz-nonexistent-xyz123, reported by Wiz via
+    ThreatDefence), then a burst of requests to non-existent paths with the
+    api-recon skill user agent "Mozilla/5.0 (spa-api-recon)" (ARTEX source,
+    skills/api-recon/scripts/harvest_static.py). The default delay of 200 ms
+    matches the ARTEX "balanced" noise profile (5 requests per second per host,
+    egress/egress.go). The FBI reports fuzzing of 500+ requests.
+    Expected Wazuh telemetry: Apache 404 lines from one source; stock rules
+    31101 and 31151 plus the ARTEX canary and user-agent rules.
+  supported_platforms:
+  - windows
+  - linux
+  input_arguments:
+    target_url:
+      description: Base URL of the lab web server (no trailing slash)
+      type: string
+      default: http://192.0.2.10
+    user_agent:
+      description: User agent sent with every request
+      type: string
+      default: Mozilla/5.0 (spa-api-recon)
+    request_count:
+      description: Number of fuzzing requests after the canary
+      type: integer
+      default: 120
+    delay_ms:
+      description: Pause between requests in milliseconds (200 = 5 req/s)
+      type: integer
+      default: 200
+  executor:
+    name: powershell
+    elevation_required: false
+    command: |
+      $c = if ($IsLinux -or $IsMacOS) { 'curl' } else { 'curl.exe' }
+      $out = [System.IO.Path]::GetTempPath() + 'artex-lab.out'
+      & $c -s -o $out -w "%{http_code} canary`n" -A "#{user_agent}" "#{target_url}/zzz-nonexistent-xyz123"
+      $words = 'admin', 'backup', 'api', 'v1', 'v2', 'internal', 'debug', 'console', 'old', 'test', 'dev', 'staging', 'upload', 'uploads', 'files', 'export', 'import', 'actuator', 'graphql', 'portal'
+      for ($i = 1; $i -le #{request_count}; $i++) {
+        $p = '/' + $words[$i % $words.Count] + '-' + $i
+        & $c -s -o $out -w "%{http_code} $p`n" -A "#{user_agent}" "#{target_url}$p"
+        Start-Sleep -Milliseconds #{delay_ms}
+      }
+    cleanup_command: |
+      Remove-Item ([System.IO.Path]::GetTempPath() + 'artex-lab.out') -ErrorAction Ignore

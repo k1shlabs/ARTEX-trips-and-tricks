@@ -1,0 +1,27 @@
+attack_technique: T1053.005
+display_name: 'Scheduled Task/Job: Scheduled Task'
+atomic_tests:
+- name: ARTEX - Scheduled task disguised as an Edge update
+  auto_generated_guid: 8d0e43ad-38b1-4a8d-b949-6c9aa88ef05e
+  description: |
+    Run on the Windows TARGET. Creates a scheduled task with the name reported in
+    ARTEX operator toolkits (MicrosoftEdgeUpdateTaskMachineUA{CEC15D9B-...},
+    Fortinet via ThreatDefence). The task runs "cmd.exe /c echo" once at 23:59 (no /sd, so the date format
+    of the Windows locale does not matter) and is deleted by the cleanup command.
+    Expected Wazuh telemetry: Sysmon event 1 for schtasks.exe with the task name
+    on the command line and, if "Audit Other Object Access Events" is enabled,
+    Security event 4698; ARTEX fake Edge task rule.
+  supported_platforms:
+  - windows
+  input_arguments:
+    task_name:
+      description: Task name reported in the toolkits
+      type: string
+      default: MicrosoftEdgeUpdateTaskMachineUA{CEC15D9B-F4BB-446A-B6E1-C61E74B016A2}
+  executor:
+    name: command_prompt
+    elevation_required: true
+    command: |
+      schtasks /create /tn "#{task_name}" /tr "cmd.exe /c echo artex-lab" /sc once /st 23:59 /f
+    cleanup_command: |
+      schtasks /delete /tn "#{task_name}" /f >nul 2>&1

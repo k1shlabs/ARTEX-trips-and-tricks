@@ -1,0 +1,58 @@
+technique_id,source_technique_id,sources,observed_activity_ptbr
+T1588.002,T1588.007,MS-1125;CS-KR;CS-VP,"Uso de ferramentas de pentest comuns (nmap, sqlmap, hydra, nuclei, ffuf, Metasploit) pelos agentes; Uso do ARTEX e de LLMs (DeepSeek, GLM, Grok, Claude) para conduzir a intrusão"
+T1583.003,,CS-KR,VPS para hospedar a instância ARTEX (38.244.50[.]120) e proxies
+T1595,,FBI;MS-1021,Varredura ativa e mapeamento WHOIS de ativos
+T1595.001,,MS-1125,Varredura de blocos IP e portas
+T1595.002,,MS-1125,Varredura de vulnerabilidades (CVEs conhecidos)
+T1595.003,,FBI;MS-1125,Fuzzing de diretórios web com 500+ requisições
+T1594,,MS-1125,"Leitura de bundles JavaScript, source maps, configs de runtime e documentação de API"
+T1580,,FBI;MS-1021;MS-1125,"Mapeamento de permissões de credenciais Azure e AWS (DryRun, validação ARM, escrita e exclusão de blob de teste)"
+T1526,,FBI,Descoberta de serviços de nuvem acessíveis com a credencial obtida
+T1087.004,,FBI;MS-1021;MS-1125,Enumeração de contas de nuvem e service principals
+T1069.003,,FBI,Descoberta de grupos e permissões de nuvem
+T1190,,FBI;MS-1125;CS-VP,"SQLi, SSTI, XXE, SSRF, IDOR, upload anônimo, injeção de comando e bypass de autenticação"
+T1078,,FBI;MS-1125;CS-VP,Credenciais vazadas e configurações de VPN roubadas
+T1078.004,,FBI;MS-1021;MS-1125;HUN,Uso de credencial de aplicação ConnectWise para autenticar em tenants de clientes
+T1133,,FBI;CS-VP,Acesso à rede interna por VPN com configuração e chave vazadas
+T1195,,FBI;MS-1021,Comprometimento da cadeia de suprimentos da ConnectWise
+T1199,,FBI;MS-1021;MS-1125,Abuso de confiança entre tenants e federação B2B
+T1110.001,,MS-1125,Adivinhação de senhas fracas
+T1110.003,,MS-1125;CS-VP,Password spray com pico de 2.900 falhas por minuto
+T1606,,FBI;CS-VP,Token de administrador forjado com chave de autenticação não rotacionada
+T1606.002,,FBI;CS-VP,Assertivas SAML não assinadas
+T1552.001,,FBI;MS-1125,"Senhas de administrador em bundles JavaScript de SPA, arquivos .env e configs"
+T1552.005,,FBI;MS-1125;CS-VP,Consulta ao serviço de metadados da nuvem via XXE
+T1552.006,,FBI,Credenciais em Group Policy Preferences
+T1555,T1555.006,FBI;CS-VP;MS-1021,Leitura de senhas LAPS; Leitura de segredos em Azure Key Vault
+T1528,,MS-1021,Obtenção de tokens de aplicação (Microsoft Graph)
+T1003.006,,MS-1125,DCSync para obter a chave krbtgt
+T1003.008,,MS-1125,Leitura de /etc/shadow
+T1558.003,,FBI;MS-1125,Kerberoasting
+T1505.003,,FBI;MS-1125;CS-VP,Web shells JSP e PHP (inclusive via log do MySQL redirecionado para pasta web)
+T1059,,FBI;MS-1125,Execução de comandos por web shell e APIs Kudu
+T1059.001,,FBI,Scripts iterativos de enumeração em PowerShell contra controladores de domínio
+T1651,,MS-1125;CS-VP,"Comandos administrativos de nuvem (Kudu, cloud systems manager, scripts em VMs Azure)"
+T1098.001,,FBI;MS-1021;MS-1125;HUN,Segredos adicionados a aplicações OAuth existentes
+T1098.003,,FBI;MS-1021;MS-1125;HUN,Aplicação se atribui o papel Global Administrator
+T1134.001,,FBI;CS-VP,Abuso de delegação restrita baseada em recurso (RBCD)
+T1574.001,,FBI;CS-VP,DLL do BLOODALCHEMY carregada por binário GameHook renomeado
+T1036.005,,FBI;CS-VP,Binário GameHook renomeado para svchost.exe
+T1105,,FBI,"Transferência de RATs (WISP, vshell, AdaptixC2)"
+T1518.001,,FBI;CS-VP,Inventário de hosts Windows sem o sensor EDR
+T1087.002,,FBI;MS-1125,Enumeração de mais de 110.000 objetos do Active Directory
+T1021,,MS-1125,Movimento lateral com reuso de credenciais
+T1021.006,,FBI,Tentativa de movimento lateral por WinRM
+T1550.002,,FBI,Pass-the-Hash (bloqueado por proteção de endpoint)
+T1550.003,,FBI,Pass-the-Ticket
+T1557.001,,FBI,Relay Kerberos e SMB
+T1114.002,,FBI;CS-VP,Leitura de caixas de correio em servidor comprometido
+T1213,T1213.006,MS-1125,Consulta a bancos de dados de backend
+T1530,,FBI;MS-1125,Leitura em massa de blobs em armazenamento de nuvem
+T1005,,FBI,Coleta de dados do sistema local
+T1074.001,,FBI,Staging local de dados
+T1074.002,,FBI,Volumes novos de 100 GB para preparar exfiltração
+T1071.001,,FBI,C2 do BLOODALCHEMY por protocolos web
+T1090,,FBI;MS-1125;CS-KR,Proxies residenciais e SOCKS
+T1090.003,,FBI;CS-VP,Tor e relays comprometidos
+T1572,,FBI;CS-VP,Túneis Chisel e SoftEther
+T1102.002,,MS-1125,Saída de comandos enviada a URLs rotativas do webhook.site

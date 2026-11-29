@@ -1,0 +1,43 @@
+attack_technique: T1606
+display_name: Forge Web Credentials
+atomic_tests:
+- name: ARTEX - Unsigned JWT spray and fake OAuth callback
+  auto_generated_guid: ff4a1776-2241-4f06-b429-ec641d1c1768
+  description: |
+    Emulates two identity probes reported for ARTEX (Wiz via ThreatDefence):
+    an unsigned JWT (alg none) sent to many SSO-style routes, and an OAuth
+    callback with a fake code (code=AAAA&state=notvalidb64!!). The token is the
+    one published in the indicators; it grants nothing.
+    Expected Wazuh telemetry: Apache lines whose url carries eyJhbGciOiJub25lI or
+    code=AAAA; ARTEX identity probe rules.
+  supported_platforms:
+  - windows
+  - linux
+  input_arguments:
+    target_url:
+      description: Base URL of the lab web server (no trailing slash)
+      type: string
+      default: http://192.0.2.10
+    user_agent:
+      description: User agent sent with every request
+      type: string
+      default: Go-http-client/1.1
+    delay_ms:
+      description: Pause between requests in milliseconds
+      type: integer
+      default: 200
+  executor:
+    name: powershell
+    elevation_required: false
+    command: |
+      $c = if ($IsLinux -or $IsMacOS) { 'curl' } else { 'curl.exe' }
+      $out = [System.IO.Path]::GetTempPath() + 'artex-lab.out'
+      $jwt = 'eyJhbGciOiJub25lIn0.eyJlbWFpbCI6InRlc3RAdGVzdC5jb20ifQ.'
+      $routes = '/sso', '/sso/login', '/sso/callback', '/auth', '/auth/login', '/auth/sso', '/oauth/token', '/oauth2/authorize', '/saml/acs', '/login/sso', '/api/auth', '/api/sso/verify'
+      foreach ($r in $routes) {
+        & $c -s -o $out -w "%{http_code} $r`n" -A "#{user_agent}" "#{target_url}$r`?token=$jwt"
+        Start-Sleep -Milliseconds #{delay_ms}
+      }
+      & $c -s -o $out -w "%{http_code} oauth-callback`n" -A "#{user_agent}" "#{target_url}/oauth/callback?code=AAAA&state=notvalidb64!!"
+    cleanup_command: |
+      Remove-Item ([System.IO.Path]::GetTempPath() + 'artex-lab.out') -ErrorAction Ignore

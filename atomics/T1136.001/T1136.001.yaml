@@ -1,0 +1,32 @@
+attack_technique: T1136.001
+display_name: 'Create Account: Local Account'
+atomic_tests:
+- name: ARTEX - Probe account and numbered probe files
+  auto_generated_guid: 78333aab-584e-4d7c-992e-2c734f92cdb5
+  description: |
+    Run on the Linux TARGET. Creates a local account and numbered probe files
+    named after the tool, as ARTEX agents label their own work (account
+    ArtexProbe and files artex-probe-<five digits> reported by Google GTIG via
+    ThreatDefence). The default name is lowercase, following the usual Linux
+    convention; the Wazuh rule matches the name case-insensitive.
+    The account has no password and no login shell.
+    Expected Wazuh telemetry: user creation in /var/log/auth.log (stock rules
+    5901/5902) and FIM or auditd records for /tmp/artex-probe-*; ARTEX artifact
+    name rule.
+  supported_platforms:
+  - linux
+  input_arguments:
+    account_name:
+      description: Local account created for the test
+      type: string
+      default: artexprobe
+  executor:
+    name: sh
+    elevation_required: true
+    command: |
+      useradd -M -s /usr/sbin/nologin #{account_name}
+      for n in 00001 00002 00003; do touch /tmp/artex-probe-$n; done
+      id #{account_name}; ls -l /tmp/artex-probe-*
+    cleanup_command: |
+      userdel #{account_name} 2>/dev/null || true
+      rm -f /tmp/artex-probe-00001 /tmp/artex-probe-00002 /tmp/artex-probe-00003

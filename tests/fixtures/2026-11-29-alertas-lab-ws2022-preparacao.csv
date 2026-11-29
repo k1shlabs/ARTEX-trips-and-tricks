@@ -1,0 +1,510 @@
+rule\.description,rule\.id,agent\.name,data\.win\.system\.channel,data\.win\.system\.computer,data\.win\.system\.eventID
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4674
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4674
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4674
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4674
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4674
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows application error event.,60602,lab-ws2022,Application,EC2AMAZ-24CAREK,1000
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+"Successful Remote Logon Detected - User:\Administrator - NTLM authentication, possible pass-the-hash attack - Possible RDP connection. Verify that LABDESK is allowed to perform RDP connections",92657,lab-ws2022,Security,EC2AMAZ-24CAREK,4624
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows User Logoff,60137,lab-ws2022,Security,EC2AMAZ-24CAREK,4634
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Windows application error event.,60602,lab-ws2022,Application,EC2AMAZ-24CAREK,1000
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+"Successful Remote Logon Detected - User:\Administrator - NTLM authentication, possible pass-the-hash attack - Possible RDP connection. Verify that LABDESK is allowed to perform RDP connections",92657,lab-ws2022,Security,EC2AMAZ-24CAREK,4624
+Privilégios especiais atribuídos ao logon de Administrator,991026,lab-ws2022,Security,EC2AMAZ-24CAREK,4672
+"Successful Remote Logon Detected - User:\Administrator - NTLM authentication, possible pass-the-hash attack - Possible RDP connection. Verify that LABDESK is allowed to perform RDP connections",92657,lab-ws2022,Security,EC2AMAZ-24CAREK,4624
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Privilégios especiais atribuídos ao logon de Administrator,991026,lab-ws2022,Security,EC2AMAZ-24CAREK,4672
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,92066,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell was used to delete files or directories,92021,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell process created an executable file in Windows root folder,92205,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,11
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell process created an executable file in Windows root folder,92205,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,11
+C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,92066,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell script querying system environment variables,91816,lab-ws2022,Microsoft-Windows-PowerShell/Operational,EC2AMAZ-24CAREK,4104
+Powershell process created an executable file in Windows root folder,92205,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,11
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell process created an executable file in Windows root folder,92205,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,11
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Discovery activity executed,92031,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Discovery activity executed,92031,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Powershell was used to delete files or directories,92021,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Powershell script querying system environment variables,91816,lab-ws2022,Microsoft-Windows-PowerShell/Operational,EC2AMAZ-24CAREK,4104
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Process loaded taskschd.dll module. May be used to create delayed malware execution,92154,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,7
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Session reconnected/disconnected to winstation,60108,lab-ws2022,Security,EC2AMAZ-24CAREK,4779
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4674
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Privilégios especiais atribuídos ao logon de Administrator,991026,lab-ws2022,Security,EC2AMAZ-24CAREK,4672
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Software protection service scheduled successfully.,60642,lab-ws2022,Application,EC2AMAZ-24CAREK,16384
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Non service account logged off.,67023,lab-ws2022,Security,EC2AMAZ-24CAREK,4634
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Privilégios especiais atribuídos ao logon de Administrator,991026,lab-ws2022,Security,EC2AMAZ-24CAREK,4672
+Windows User Logoff,60137,lab-ws2022,Security,EC2AMAZ-24CAREK,4634
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+New Windows Service Created,61138,lab-ws2022,System,EC2AMAZ-24CAREK,7045
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Software protection service scheduled successfully.,60642,lab-ws2022,Application,EC2AMAZ-24CAREK,16384
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,92066,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell script querying system environment variables,91816,lab-ws2022,Microsoft-Windows-PowerShell/Operational,EC2AMAZ-24CAREK,4104
+Powershell process created an executable file in Windows root folder,92205,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,11
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell script querying system environment variables,91816,lab-ws2022,Microsoft-Windows-PowerShell/Operational,EC2AMAZ-24CAREK,4104
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell script querying system environment variables,91816,lab-ws2022,Microsoft-Windows-PowerShell/Operational,EC2AMAZ-24CAREK,4104
+Powershell process created an executable file in Windows root folder,92205,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,11
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell was used to delete files or directories,92021,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell process created an executable file in Windows root folder,92205,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,11
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows application error event.,60602,lab-ws2022,Application,EC2AMAZ-24CAREK,1000
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+Windows User Logoff,60137,lab-ws2022,Security,EC2AMAZ-24CAREK,4634
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+Política de auditoria do sistema alterada por Administrator,991031,lab-ws2022,Security,EC2AMAZ-24CAREK,4719
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4674
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4674
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Software protection service scheduled successfully.,60642,lab-ws2022,Application,EC2AMAZ-24CAREK,16384
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+Service startup type was changed,61104,lab-ws2022,System,EC2AMAZ-24CAREK,7040
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Software protection service scheduled successfully.,60642,lab-ws2022,Application,EC2AMAZ-24CAREK,16384
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Session reconnected/disconnected to winstation,60108,lab-ws2022,Security,EC2AMAZ-24CAREK,4778
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+New Windows Service Created,61138,lab-ws2022,System,EC2AMAZ-24CAREK,7045
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+Windows audit failure event,60104,lab-ws2022,Security,EC2AMAZ-24CAREK,4957
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell was used to delete files or directories,92021,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Powershell script querying system environment variables,91816,lab-ws2022,Microsoft-Windows-PowerShell/Operational,EC2AMAZ-24CAREK,4104
+C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,92066,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Powershell process created an executable file in Windows root folder,92205,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,11
+C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,92066,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Powershell script querying system environment variables,91816,lab-ws2022,Microsoft-Windows-PowerShell/Operational,EC2AMAZ-24CAREK,4104
+Powershell was used to delete files or directories,92021,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Powershell script querying system environment variables,91816,lab-ws2022,Microsoft-Windows-PowerShell/Operational,EC2AMAZ-24CAREK,4104
+C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,92066,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Powershell script querying system environment variables,91816,lab-ws2022,Microsoft-Windows-PowerShell/Operational,EC2AMAZ-24CAREK,4104
+Powershell was used to delete files or directories,92021,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Powershell was used to delete files or directories,92021,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Powershell process created an executable file in Windows root folder,92205,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,11
+C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,92066,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,92066,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Powershell was used to delete files or directories,92021,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Powershell process created an executable file in Windows root folder,92205,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,11
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Discovery activity executed,92031,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Discovery activity executed,92031,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+Powershell process created an executable file in Windows root folder,92205,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,11
+C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,92066,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,1
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+A process was created.,67027,lab-ws2022,Security,EC2AMAZ-24CAREK,4688
+Process loaded taskschd.dll module. May be used to create delayed malware execution,92154,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,7
+Process loaded taskschd.dll module. May be used to create delayed malware execution,92154,lab-ws2022,Microsoft-Windows-Sysmon/Operational,EC2AMAZ-24CAREK,7
+Failed attempt to perform a privileged operation,60107,lab-ws2022,Security,EC2AMAZ-24CAREK,4673

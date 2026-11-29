@@ -1,0 +1,21 @@
+sequenceDiagram
+  autonumber
+  participant EV as Evento de mudança no grafo
+  participant P as Planner
+  participant Q as Fila de intents
+  participant W as Worker
+  participant PX as Proxy de gravação (8788)
+  participant T as Alvo
+  participant DB as Grafos (PostgreSQL)
+  EV-->>P: acorda (debounce de 800 ms)
+  P->>DB: lê graph_overview, cobertura e escopo
+  P->>Q: despacha 0..N intents
+  W->>Q: reivindica 1 intent (polling a cada 800 ms quando ocioso)
+  W->>PX: comando real (shell / HTTP)
+  PX->>T: requisição
+  T-->>PX: resposta gravada como evidência
+  PX-->>W: resultado
+  W->>DB: grava fato, ativo ou achado
+  DB-->>EV: mudança no grafo
+  Note over W: técnica repetida cerca de 3 vezes sem progresso é abandonada
+  Note over P,W: intent limitado a 20 min, ao esgotar orçamento o shell é retirado

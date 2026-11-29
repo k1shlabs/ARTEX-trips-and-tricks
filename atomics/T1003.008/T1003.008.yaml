@@ -1,0 +1,25 @@
+attack_technique: T1003.008
+display_name: 'OS Credential Dumping: /etc/passwd and /etc/shadow'
+atomic_tests:
+- name: ARTEX - Web user attempts to read /etc/shadow
+  auto_generated_guid: 1c6104f2-c142-4181-a28b-bdd906e4fb41
+  description: |
+    Run on the Linux TARGET. The web server user reads /etc/passwd and tries
+    /etc/shadow (denied), as ARTEX agents do from a web shell (Microsoft
+    25/11/2026 maps the /etc/shadow reads to T1003.008).
+    Expected Wazuh telemetry: auditd records for /etc/shadow access by uid
+    www-data with a failed result (requires an audit watch on /etc/shadow);
+    ARTEX secret-read rule.
+  supported_platforms:
+  - linux
+  input_arguments:
+    web_user:
+      description: Web server user
+      type: string
+      default: www-data
+  executor:
+    name: sh
+    elevation_required: true
+    command: |
+      runuser -u #{web_user} -- cat /etc/passwd > /dev/null
+      runuser -u #{web_user} -- cat /etc/shadow || true

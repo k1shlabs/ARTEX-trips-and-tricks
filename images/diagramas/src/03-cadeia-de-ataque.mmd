@@ -1,0 +1,12 @@
+flowchart LR
+  A["Reconhecimento<br/>T1595, T1594, T1580, T1526<br/>leitura de bundles JS, source maps, Swagger,<br/>canário /zzz-nonexistent-xyz123, fuzzing 500+ req"]
+  B["Acesso inicial<br/>T1190, T1078, T1199, T1195, T1110.003<br/>SQLi, SSTI, XXE, SSRF, IDOR, upload anônimo,<br/>SAML não assinado, JWT alg none, password spray"]
+  C["Execução e persistência<br/>T1505.003, T1059, T1651, T1098.001<br/>web shells JSP/PHP/ASPX, Kudu/SCM,<br/>credenciais adicionadas a apps OAuth, RATs"]
+  D["Escalada e credenciais<br/>T1098.003, T1552.005, T1558.003, T1003.006<br/>IMDS via XXE, Kerberoasting, DCSync,<br/>LAPS, Key Vault, app como Global Admin"]
+  E["Descoberta interna e movimento lateral<br/>T1087.002, T1518.001, T1021.006, T1550.002/003<br/>110.000+ objetos AD, cobertura de EDR,<br/>WinRM, PtH, PtT, relay Kerberos"]
+  F["Coleta e exfiltração<br/>T1530, T1114.002, T1213, T1074<br/>leitura de blobs, caixas de correio, bancos,<br/>webhook.site rotativo, volumes de 100 GB"]
+  G["C2 e infraestrutura<br/>T1090.003, T1572, T1071.001<br/>proxies residenciais, Tor, Chisel, SoftEther,<br/>WISP, vshell, AdaptixC2, BLOODALCHEMY"]
+  A --> B --> C --> D --> E --> F
+  C -.-> G
+  E -.-> G
+  F -.-> G

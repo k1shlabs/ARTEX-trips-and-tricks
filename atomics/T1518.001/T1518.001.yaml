@@ -1,0 +1,27 @@
+attack_technique: T1518.001
+display_name: 'Software Discovery: Security Software Discovery'
+atomic_tests:
+- name: ARTEX - Endpoint sensor coverage inventory
+  auto_generated_guid: 085b0c08-60a3-442e-9f74-d608e8b790fe
+  description: |
+    Run on the Windows TARGET. Emulates the operator instruction recovered by
+    CrowdStrike in the VAPOR PANDA intrusions: find hosts without the endpoint
+    sensor by checking the process list and program folders (also listed in the
+    FBI FLASH). Read-only; the result is only printed.
+    Expected Wazuh telemetry: Sysmon event 1 for tasklist, sc and PowerShell
+    with security product names on the command line; ARTEX EDR inventory rule.
+  supported_platforms:
+  - windows
+  executor:
+    name: powershell
+    elevation_required: false
+    command: |
+      tasklist.exe /fi "imagename eq MsMpEng.exe" | Out-Null
+      tasklist.exe /fi "imagename eq CSFalconService.exe" | Out-Null
+      sc.exe query WinDefend | Out-Null
+      sc.exe query WazuhSvc | Out-Null
+      $names = 'CrowdStrike', 'SentinelOne', 'Windows Defender', 'Elastic', 'ossec-agent', 'Sophos', 'Symantec'
+      foreach ($n in $names) {
+        Test-Path "C:\Program Files\$n", "C:\Program Files (x86)\$n" | Out-Null
+      }
+      Get-Process | Where-Object { $_.Name -match 'MsMpEng|CSFalcon|SentinelAgent|elastic-agent|wazuh-agent|SophosHealth' } | Select-Object Name, Id

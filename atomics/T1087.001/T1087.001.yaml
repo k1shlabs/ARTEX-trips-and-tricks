@@ -1,0 +1,29 @@
+attack_technique: T1087.001
+display_name: 'Account Discovery: Local Account'
+atomic_tests:
+- name: ARTEX - Machine-speed discovery burst on a Windows host
+  auto_generated_guid: 03fc86d9-5689-4852-8ff3-a096652cea75
+  description: |
+    Run on the Windows TARGET. Emulates an ARTEX worker enumerating a host it
+    reached: a fast sequence of account, group, system and network discovery
+    commands, one after another, as the FBI describes ("iterative PowerShell
+    enumeration") and Microsoft characterises (several commands in minutes).
+    Read-only commands; nothing is changed.
+    Expected Wazuh telemetry: Sysmon event 1 per command; stock discovery rules
+    92031-92036 and the ARTEX discovery burst rule (frequency in a short window).
+  supported_platforms:
+  - windows
+  input_arguments:
+    delay_ms:
+      description: Pause between commands in milliseconds
+      type: integer
+      default: 500
+  executor:
+    name: powershell
+    elevation_required: false
+    command: |
+      $cmds = 'whoami /all', 'net user', 'net localgroup administrators', 'net accounts', 'hostname', 'systeminfo', 'ipconfig /all', 'route print', 'netstat -ano', 'tasklist /v', 'query user', 'cmdkey /list'
+      foreach ($c in $cmds) {
+        cmd.exe /c $c | Out-Null
+        Start-Sleep -Milliseconds #{delay_ms}
+      }

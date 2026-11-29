@@ -1,0 +1,22 @@
+flowchart LR
+  subgraph EXT["Borda e aplicações"]
+    WAF["WAF / proxy reverso / access log<br/>user agents, canários, rajadas 4xx,<br/>ritmo fixo, alg none, OAuth callback"]
+  end
+  subgraph IDP["Identidade"]
+    ENTRA["Entra ID / Okta<br/>spray em ritmo de 1 s,<br/>erros 7000215/7000222,<br/>app se atribui papel"]
+  end
+  subgraph CLOUD["Nuvem"]
+    CT["CloudTrail / Azure Activity<br/>DryRun em rajada, AccessDenied sweep,<br/>deployments/validate, blob write+delete"]
+  end
+  subgraph HOSTS["Servidores"]
+    EDR["Sysmon / auditd / Wazuh FIM<br/>servidor web gerando shell,<br/>script novo em pasta web,<br/>leitura de segredos, artefatos artex"]
+  end
+  subgraph NET["Rede"]
+    NDR["Zeek / Suricata / firewall<br/>console 8787, proxy 8788,<br/>APIs de LLM a partir de servidores,<br/>webhook.site, túneis"]
+  end
+  A["Atividade ARTEX"] --> WAF
+  A --> ENTRA
+  A --> CT
+  A --> EDR
+  A --> NDR
+  WAF & ENTRA & CT & EDR & NDR --> SIEM["SIEM (Wazuh)<br/>correlação por origem e janela de tempo"]

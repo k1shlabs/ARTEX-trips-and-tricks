@@ -1,0 +1,11 @@
+flowchart LR
+  S["Storm-0940<br/>ARTEX + agentes"]
+  SP["Password spray cross-tenant<br/>10 a 14/10, 144.172.64[.]99<br/>327 contas, 8 organizações<br/>pico 2.900 falhas/min"]
+  CW["Credencial de aplicação<br/>ConnectWise Cloud Backup<br/>(client assertion no tenant do fornecedor)"]
+  T["Tenants de clientes M365<br/>tentativas em 2.250+ tenants"]
+  G["Tokens Microsoft Graph<br/>sem login interativo"]
+  P["Persistência e privilégio<br/>app se atribui Global Administrator<br/>segredos novos em outros apps (validade 2028)"]
+  R["Reconhecimento Graph,<br/>Exchange, SharePoint, Teams, ARM"]
+  S --> SP
+  S --> CW --> T --> G --> P
+  G --> R
